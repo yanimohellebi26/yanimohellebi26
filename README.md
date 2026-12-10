@@ -79,36 +79,38 @@ class YaniMohellebi:
 <tr>
 <td width="50%" valign="top">
 
-### [NeutraView](https://github.com/yanimohellebi26/NeutraView)
-AI-powered platform for neutral cultural reviews. Sentiment analysis, objective summaries, and psychological profiling from user reviews.
-<br/><sub>FastAPI &bull; React &bull; Hugging Face &bull; PostgreSQL &bull; Docker</sub>
+### WhyPath
+Redundancy-aware, model-verified explanations for link predictions in property graphs (Neo4j). Measures how many paths really support a prediction (effective number of paths), picks the granularity of the explanation (single paths, path bundles or meta-paths), and checks with the model that it is necessary and sufficient. Studied on 3 real graphs, 4 predictors (incl. R-GCN and LightGCN) and 13 explainers (incl. GNNExplainer and PGExplainer). Companion tooling: a Neo4j plugin (Java procedures) and an MCP server that exposes the explanations to LLM agents.
+<br/><sub>Python &bull; PyTorch &bull; Neo4j / Cypher &bull; Java &bull; MCP</sub>
+<br/><sub><i>Research in progress — repository private until the first preprint.</i></sub>
 
-### [SUBSENSE](https://github.com/yanimohellebi26/instagram-video)
-Intelligent Instagram video analysis: downloads video, extracts audio, generates multilingual transcripts with Whisper, and evaluates speaker personalities.
-<br/><sub>FastAPI &bull; React &bull; Whisper &bull; GPT-4 &bull; FFmpeg</sub>
-
-### [RAG-Master1](https://github.com/yanimohellebi26/RAG-Master1)
-RAG-based pedagogical assistant for answering questions about Master's coursework.
-<br/><sub>JavaScript &bull; RAG &bull; LLM</sub>
+### Hémicycle 12
+Multi-agent LLM simulation of French legislative deliberation: 12 AI commissioners running on 7 different LLM providers debate and vote in structured rounds on presidential bills, grounded by retrieval (RAG) over French institutional and economic reports. Opinion and coalition dynamics are analysed with DeGroot convergence, Shannon entropy, Sarle's bimodality and an influence graph (PageRank, Louvain).
+<br/><sub>Python &bull; LiteLLM &bull; FastAPI &bull; Qdrant &bull; PostgreSQL &bull; NetworkX &bull; Docker</sub>
+<br/><sub><i>Research master's thesis — repository private for now.</i></sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [Semantic Segmentation](https://github.com/yanimohellebi26/segmentation-semantique)
-3D segmentation of urban scenes from point clouds using deep neural networks. Research project at LE2I Lab.
-<br/><sub>PyTorch &bull; TensorFlow &bull; Point Cloud Library</sub>
+### [Explainability on Graphs (Neo4j)](https://github.com/yanimohellebi26/xai-graph-neo4j)
+Can a prediction be explained from the graph itself? Link prediction on a Neo4j property graph (enriched MovieLens) with a temporal protocol and leakage checks, a transparent path model in Cypher and a black box (FastRP + logistic regression). Seven explanation strategies (neighbours, paths, path bundles, meta-paths, occlusion, counterfactual) are scored on necessity, sufficiency, stability, size and cost.
+<br/><sub>Python &bull; Neo4j 5 + GDS &bull; Cypher &bull; scikit-learn &bull; Docker</sub>
+<br/><sub>[Report (PDF)](https://github.com/yanimohellebi26/xai-graph-neo4j/blob/main/rapport/rapport.pdf) &bull; [Executed notebook](https://github.com/yanimohellebi26/xai-graph-neo4j/blob/main/notebooks/XAI_Graph_Colab_execute.ipynb)</sub>
+<br/>[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yanimohellebi26/xai-graph-neo4j/blob/main/notebooks/XAI_Graph_Colab.ipynb)
 
-### [The Mind](https://github.com/yanimohellebi26/the_mind)
-Multiplayer card game with AI trained on 10,000 games using XGBoost. TCP socket networking with mutex synchronisation.
-<br/><sub>C &bull; XGBoost &bull; TCP Sockets &bull; SDL2</sub>
-
-### [Exam Cheating Detection](https://github.com/yanimohellebi26/detection_triche)
-Video-based system that flags suspicious behaviour during exams using motion detection and activity analysis.
-<br/><sub>OpenCV &bull; PyTorch &bull; FastAPI</sub>
+### [RAG-Master1](https://github.com/yanimohellebi26/RAG-Master1)
+RAG teaching assistant for Master 1 computer-science courses: query rewriting, hybrid search (BM25 + embeddings), re-ranking, cited sources and an automatic evaluation pipeline. Study tools (quizzes, flashcards, mind maps) and MCP servers to pull in external content.
+<br/><sub>Python &bull; LangChain &bull; ChromaDB &bull; OpenAI &bull; Flask &bull; React</sub>
 
 </td>
 </tr>
 </table>
+
+### More projects
+
+- [**3D Semantic Segmentation**](https://github.com/yanimohellebi26/segmentation-semantique) — semantic segmentation of urban scenes (Dijon, Paris, Lille) from annotated point clouds with PointNet and PointNet++. <sub>PyTorch &bull; CloudCompare</sub>
+- [**Exam Cheating Detection**](https://github.com/yanimohellebi26/detection_triche) — flags suspicious behaviour from video (face detection) and audio analysis, with a web interface. <sub>OpenCV &bull; MediaPipe &bull; FastAPI &bull; React</sub>
+- [**The Mind**](https://github.com/yanimohellebi26/the_mind) — networked multiplayer card game with an AI player trained with XGBoost on 10,000 simulated games; TCP sockets with mutex synchronisation. <sub>C &bull; Python &bull; XGBoost &bull; SDL2</sub>
 
 > See all my projects on my [portfolio](https://www.yanimohellebi.tech).
 
