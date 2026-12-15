@@ -2,7 +2,7 @@
 
 # Yani Mohellebi
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=C770F0&center=true&vCenter=true&width=620&lines=AI+R%26D+Engineer+%40+Siemens+DISW;Master's+in+AI+%E2%80%94+Universit%C3%A9+de+Bourgogne;NLP+%7C+Computer+Vision+%7C+Intelligent+Agents;From+Research+to+Production" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=4F9BD9&center=true&vCenter=true&width=620&lines=AI+R%26D+apprentice+%40+Siemens;M2+IASD+%40+Paris+Dauphine-PSL;LLM+agents+%7C+RAG+%7C+Graph+explainability" alt="Typing SVG" />
 
 **Building AI systems that bridge academic research and industrial applications**
 
@@ -19,10 +19,11 @@
 ```python
 class YaniMohellebi:
     def __init__(self):
-        self.role = "AI R&D Engineer Apprentice @ Siemens DISW, Lyon"
-        self.education = "Master's in AI — Université de Bourgogne, Dijon"
-        self.research = "Former intern @ LE2I Lab (3D semantic segmentation)"
-        self.focus = ["NLP", "Computer Vision", "Intelligent Agents", "LLM Systems"]
+        self.role = "AI R&D engineer, apprentice @ Siemens Digital Industries Software, Lyon"
+        self.education = "M2 IASD @ Université Paris Dauphine-PSL (2026-2027)"
+        self.research = "Former research intern @ LE2I lab, Dijon (3D point clouds)"
+        self.focus = ["LLM agents", "RAG", "Evaluation", "Graph explainability"]
+        self.looking_for = "Full-time AI engineer role from September 2027"
 
     def get_stack(self):
         return {
@@ -80,14 +81,14 @@ class YaniMohellebi:
 <td width="50%" valign="top">
 
 ### WhyPath
-Redundancy-aware, model-verified explanations for link predictions in property graphs (Neo4j). Measures how many paths really support a prediction (effective number of paths), picks the granularity of the explanation (single paths, path bundles or meta-paths), and checks with the model that it is necessary and sufficient. Studied on 3 real graphs, 4 predictors (incl. R-GCN and LightGCN) and 13 explainers (incl. GNNExplainer and PGExplainer). Companion tooling: a Neo4j plugin (Java procedures) and an MCP server that exposes the explanations to LLM agents.
-<br/><sub>Python &bull; PyTorch &bull; Neo4j / Cypher &bull; Java &bull; MCP</sub>
-<br/><sub><i>Research in progress — repository private until the first preprint.</i></sub>
+Explains link predictions on graphs and verifies with the model that each explanation is necessary and sufficient. Studied on 3 graphs and 4 predictors, including R-GCN and LightGCN. The code (Python library, Neo4j plugin, MCP server) stays private until the preprint.
+<br/><sub>Python &bull; PyTorch &bull; Neo4j GDS &bull; Java &bull; MCP</sub>
+<br/><sub><i>Paper in preparation.</i></sub>
 
-### Hémicycle 12
-Multi-agent LLM simulation of French legislative deliberation: 12 AI commissioners running on 7 different LLM providers debate and vote in structured rounds on presidential bills, grounded by retrieval (RAG) over French institutional and economic reports. Opinion and coalition dynamics are analysed with DeGroot convergence, Shannon entropy, Sarle's bimodality and an influence graph (PageRank, Louvain).
-<br/><sub>Python &bull; LiteLLM &bull; FastAPI &bull; Qdrant &bull; PostgreSQL &bull; NetworkX &bull; Docker</sub>
-<br/><sub><i>Research master's thesis — repository private for now.</i></sub>
+### [Hémicycle 12](https://github.com/yanimohellebi26/hemicycle-12)
+Twelve AI commissioners, served by seven LLM providers and grounded by RAG in French institutional reports, debate and vote on the bills of the presidential race. Opinion dynamics are measured round by round: DeGroot convergence, Shannon entropy, polarisation, influence graph (PageRank, Louvain). Part of my master's research thesis.
+<br/><sub>Python &bull; LiteLLM &bull; FastAPI &bull; Qdrant &bull; PostgreSQL &bull; NetworkX &bull; D3.js</sub>
+<br/><sub>[Live demo](https://hemicycle-12.vercel.app) &bull; first version: [12 Angry Agents](https://github.com/yanimohellebi26/12_angry_man_geopol)</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -96,11 +97,12 @@ Multi-agent LLM simulation of French legislative deliberation: 12 AI commissione
 Can a prediction be explained from the graph itself? Link prediction on a Neo4j property graph (enriched MovieLens) with a temporal protocol and leakage checks, a transparent path model in Cypher and a black box (FastRP + logistic regression). Seven explanation strategies (neighbours, paths, path bundles, meta-paths, occlusion, counterfactual) are scored on necessity, sufficiency, stability, size and cost.
 <br/><sub>Python &bull; Neo4j 5 + GDS &bull; Cypher &bull; scikit-learn &bull; Docker</sub>
 <br/><sub>[Report (PDF)](https://github.com/yanimohellebi26/xai-graph-neo4j/blob/main/rapport/rapport.pdf) &bull; [Executed notebook](https://github.com/yanimohellebi26/xai-graph-neo4j/blob/main/notebooks/XAI_Graph_Colab_execute.ipynb)</sub>
-<br/>[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yanimohellebi26/xai-graph-neo4j/blob/main/notebooks/XAI_Graph_Colab.ipynb)
+<br/><sub>[Live demo](https://xai-graph-neo4j.vercel.app)</sub> [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yanimohellebi26/xai-graph-neo4j/blob/main/notebooks/XAI_Graph_Colab.ipynb)
 
 ### [RAG-Master1](https://github.com/yanimohellebi26/RAG-Master1)
 RAG teaching assistant for Master 1 computer-science courses: query rewriting, hybrid search (BM25 + embeddings), re-ranking, cited sources and an automatic evaluation pipeline. Study tools (quizzes, flashcards, mind maps) and MCP servers to pull in external content.
 <br/><sub>Python &bull; LangChain &bull; ChromaDB &bull; OpenAI &bull; Flask &bull; React</sub>
+<br/><sub>[Live demo](https://rag-master1.vercel.app)</sub>
 
 </td>
 </tr>
@@ -108,9 +110,11 @@ RAG teaching assistant for Master 1 computer-science courses: query rewriting, h
 
 ### More projects
 
-- [**3D Semantic Segmentation**](https://github.com/yanimohellebi26/segmentation-semantique) — semantic segmentation of urban scenes (Dijon, Paris, Lille) from annotated point clouds with PointNet and PointNet++. <sub>PyTorch &bull; CloudCompare</sub>
-- [**Exam Cheating Detection**](https://github.com/yanimohellebi26/detection_triche) — flags suspicious behaviour from video (face detection) and audio analysis, with a web interface. <sub>OpenCV &bull; MediaPipe &bull; FastAPI &bull; React</sub>
-- [**The Mind**](https://github.com/yanimohellebi26/the_mind) — networked multiplayer card game with an AI player trained with XGBoost on 10,000 simulated games; TCP sockets with mutex synchronisation. <sub>C &bull; Python &bull; XGBoost &bull; SDL2</sub>
+- [**CineAgent**](https://github.com/yanimohellebi26/cineAgent): five LLM agents rewrite the ending of a film from a "what if", then a critic scores it. [Live demo](https://cineagent-sigma.vercel.app). <sub>Python &bull; LangGraph &bull; Gemini</sub>
+- [**Sea Sight**](https://github.com/yanimohellebi26/ais): team master's project (9 contributors) that loads NOAA AIS ship data into PostGIS and serves a traffic map, dashboards and an ETL control panel. [Live demo](https://sea-sight-delta.vercel.app). <sub>Python &bull; Spring Boot &bull; React &bull; MapLibre &bull; PostGIS</sub>
+- [**3D Semantic Segmentation**](https://github.com/yanimohellebi26/segmentation-semantique): urban LiDAR point clouds (Paris-Lille-3D) segmented with PointNet++ in plain PyTorch, CPU inference. <sub>PyTorch &bull; NumPy</sub>
+- [**Exam Cheating Detection**](https://github.com/yanimohellebi26/detection_triche): lists the passages of an exam video a proctor should check: candidate out of frame, several faces, face too close, head turned. <sub>OpenCV (YuNet) &bull; FastAPI &bull; React</sub>
+- [**The Mind**](https://github.com/yanimohellebi26/the_mind): networked multiplayer card game with an AI player trained with XGBoost on simulated games; TCP sockets with mutex synchronisation. <sub>C &bull; Python &bull; XGBoost &bull; SDL2</sub>
 
 > See all my projects on my [portfolio](https://www.yanimohellebi.tech).
 
@@ -120,10 +124,10 @@ RAG teaching assistant for Master 1 computer-science courses: query rewriting, h
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yanimohellebi26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0b22&title_color=C770F0&icon_color=C770F0&text_color=f4f4ff" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanimohellebi26&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0b22&title_color=C770F0&text_color=f4f4ff&langs_count=8" height="170" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=yanimohellebi26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0b22&title_color=4F9BD9&icon_color=4F9BD9&text_color=f4f4ff" height="170" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanimohellebi26&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0b22&title_color=4F9BD9&text_color=f4f4ff&langs_count=8" height="170" alt="Top Languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yanimohellebi26&theme=tokyonight&hide_border=true&background=0f0b22&ring=C770F0&fire=C770F0&currStreakLabel=C770F0" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yanimohellebi26&theme=tokyonight&hide_border=true&background=0f0b22&ring=4F9BD9&fire=4F9BD9&currStreakLabel=4F9BD9" alt="GitHub Streak" />
 
 </div>
 
@@ -135,20 +139,18 @@ RAG teaching assistant for Master 1 computer-science courses: query rewriting, h
 <tr>
 <td width="50%">
 
-**@ Siemens DISW** (Oct 2025 - Oct 2027)
-- Intelligent agent architectures with LangChain & LangGraph
-- NLP & Computer Vision for industrial applications
-- REST APIs and system integrations
-- Graph databases (Neo4j / Cypher)
+**@ Siemens Digital Industries Software** (Oct 2025 - Sep 2027)
+- Lead developer of a multi-agent merge-request reviewer (LangGraph) used by 14 teams
+- GitLab MCP server and an offline benchmark of the reviewer
+- A team assistant that answers from meetings, tickets and code, citing its sources
 
 </td>
 <td width="50%">
 
-**@ Universite de Bourgogne**
-- Advanced Machine Learning & Deep Learning
-- Natural Language Processing
-- Computer Vision
-- AI research and applied projects
+**@ Université Paris Dauphine-PSL** (M2 IASD, 2026-2027)
+- Deep learning, reinforcement learning, generative AI
+- NLP and computer vision
+- Agentic AI, large-scale ML
 
 </td>
 </tr>
@@ -160,9 +162,9 @@ RAG teaching assistant for Master 1 computer-science courses: query rewriting, h
 
 > *"Artificial intelligence is not an end in itself, but a means to solve tomorrow's challenges."*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C770F0?style=for-the-badge&logo=vercel&logoColor=white)](https://www.yanimohellebi.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4F9BD9?style=for-the-badge&logo=vercel&logoColor=white)](https://www.yanimohellebi.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yani-m/)
 
-![Profile Views](https://komarev.com/ghpvc/?username=yanimohellebi26&color=C770F0&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=yanimohellebi26&color=4F9BD9&style=for-the-badge)
 
 </div>
