@@ -27,11 +27,11 @@ class YaniMohellebi:
 
     def get_stack(self):
         return {
-            "languages":  ["Python", "JavaScript/TypeScript", "C", "C++", "Java", "SQL", "Cypher", "OCaml"],
-            "ai_ml":      ["PyTorch", "TensorFlow", "LangChain", "LangGraph", "Hugging Face", "Scikit-learn", "OpenCV"],
+            "languages":  ["Python", "JavaScript/TypeScript", "C", "C++", "Java", "SQL", "Cypher"],
+            "ai_ml":      ["PyTorch", "LangChain", "LangGraph", "Hugging Face", "Scikit-learn", "OpenCV"],
             "backend":    ["FastAPI", "REST APIs", "Node.js"],
             "frontend":   ["React", "SvelteKit", "Tailwind CSS"],
-            "databases":  ["PostgreSQL", "MongoDB", "Neo4j", "SQLite"],
+            "databases":  ["PostgreSQL", "Neo4j", "SQLite"],
             "devops":     ["Docker", "Git", "Linux", "Postman", "Flyway"],
         }
 ```
@@ -53,7 +53,6 @@ class YaniMohellebi:
 
 #### AI / ML
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -65,7 +64,6 @@ class YaniMohellebi:
 ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -90,6 +88,11 @@ Twelve AI commissioners, served by seven LLM providers and grounded by RAG in Fr
 <br/><sub>Python &bull; LiteLLM &bull; FastAPI &bull; Qdrant &bull; PostgreSQL &bull; NetworkX &bull; D3.js</sub>
 <br/><sub>[Live demo](https://hemicycle-12.vercel.app) &bull; first version: [12 Angry Agents](https://github.com/yanimohellebi26/12_angry_man_geopol)</sub>
 
+### [Aiguilleur](https://github.com/yanimohellebi26/aiguilleur)
+LLM gateway with an OpenAI-compatible API, placed between applications and model providers. For each call it checks the API key and the quota, routes to the cheapest model for the task unless the application names one, and reuses a cached answer when it can. Otherwise it reserves the cost on the team budget and fails over to a backup model when a provider is down. Accepted calls are logged, and agent sessions get a full trace. Redis holds what every call reads; Cassandra keeps the reference data and the logs. Load-tested on a laptop with simulated providers: up to 2,037 cached requests per second. Started as a NoSQL course project at Paris Dauphine-PSL.
+<br/><sub>Python &bull; Starlette &bull; Redis &bull; Cassandra &bull; Docker &bull; Streamlit</sub>
+<br/><sub>[Live demo](https://aiguilleur-indol.vercel.app) (replay of a recorded run) &bull; [Report (PDF, in French)](https://github.com/yanimohellebi26/aiguilleur/blob/main/rapport/rapport.pdf)</sub>
+
 </td>
 <td width="50%" valign="top">
 
@@ -112,7 +115,7 @@ RAG teaching assistant for Master 1 computer-science courses: query rewriting, h
 
 - [**CineAgent**](https://github.com/yanimohellebi26/cineAgent): five LLM agents rewrite the ending of a film from a "what if", then a critic scores it. [Live demo](https://cineagent-sigma.vercel.app). <sub>Python &bull; LangGraph &bull; Gemini</sub>
 - [**Sea Sight**](https://github.com/yanimohellebi26/ais): team master's project (9 contributors) that loads NOAA AIS ship data into PostGIS and serves a traffic map, dashboards and an ETL control panel. [Live demo](https://sea-sight-delta.vercel.app). <sub>Python &bull; Spring Boot &bull; React &bull; MapLibre &bull; PostGIS</sub>
-- [**3D Semantic Segmentation**](https://github.com/yanimohellebi26/segmentation-semantique): urban LiDAR point clouds (Paris-Lille-3D) segmented with PointNet++ in plain PyTorch, CPU inference. <sub>PyTorch &bull; NumPy</sub>
+- [**3D Semantic Segmentation**](https://github.com/yanimohellebi26/segmentation-semantique): labels every point of street LiDAR scans (Paris-Lille-3D, 9 classes). Point Transformer V3, fine-tuned from the pretrained Utonia weights on three Lille scans, reaches 91.2% mIoU on the whole Paris street, against 58.1% for PointNet++ trained on the same scans. [Live demo](https://segmentation-semantique.vercel.app). <sub>PyTorch &bull; Point Transformer V3 &bull; PointNet++ &bull; NumPy</sub>
 - [**Exam Cheating Detection**](https://github.com/yanimohellebi26/detection_triche): lists the passages of an exam video a proctor should check: candidate out of frame, several faces, face too close, head turned. <sub>OpenCV (YuNet) &bull; FastAPI &bull; React</sub>
 - [**The Mind**](https://github.com/yanimohellebi26/the_mind): networked multiplayer card game with an AI player trained with XGBoost on simulated games; TCP sockets with mutex synchronisation. <sub>C &bull; Python &bull; XGBoost &bull; SDL2</sub>
 
