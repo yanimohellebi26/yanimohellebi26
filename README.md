@@ -1,10 +1,10 @@
 # Yani Mohellebi
 
-AI engineer. I build LLM agents and measure how well they work.
+AI engineer, Paris and Lyon. I build LLM agents and measure how well they work.
 
 I am an apprentice AI R&D engineer at Siemens Digital Industries Software in Lyon and a Master 2 IASD student at Université Paris Dauphine-PSL.
 
-**Available from September 2027** for a permanent position, a graduate programme or a PhD, in Paris or Lyon.
+**Available from September 2027** for a permanent position, a graduate programme or a PhD.
 
 [Website](https://www.yanimohellebi.tech) · [LinkedIn](https://www.linkedin.com/in/yani-m/) · [yanimohellebi@gmail.com](mailto:yanimohellebi@gmail.com)
 
@@ -24,7 +24,7 @@ Can a link prediction be explained by the paths of the graph? It depends on redu
 
 ### [RAG course assistant](https://github.com/yanimohellebi26/RAG-Master1)
 
-Answers questions on Master 1 computer science courses and cites its sources. On a public benchmark of 80 questions, hybrid search beat BM25 but ranked the right passage lower than semantic search alone (MRR@10 of 0.79 against 0.91).
+Answers questions on Master 1 computer science courses and cites its sources. On 60 benchmark questions with a known source passage, hybrid search beat BM25 but ranked the right passage lower than semantic search alone (MRR@10 of 0.79 against 0.91).
 
 [Live demo](https://rag-master1.vercel.app) · Python, LangChain, ChromaDB, React
 
@@ -36,7 +36,7 @@ An LLM gateway with an OpenAI-compatible API: quotas, team budgets, caching, and
 
 ### [3D street segmentation](https://github.com/yanimohellebi26/segmentation-semantique)
 
-Labels every point of a street LiDAR scan. Trained on three scans of Lille and tested on a whole street in Paris, Point Transformer V3 reaches 91.2% mIoU, against 58.1% for PointNet++.
+Labels every point of a street LiDAR scan. Trained on three scans of Lille and tested on a whole street in Paris, a pretrained Point Transformer V3 reaches 91.2% mIoU, against 58.1% for PointNet++.
 
 [Live demo](https://segmentation-semantique.vercel.app) · PyTorch, Point Transformer V3
 
