@@ -16,12 +16,6 @@ Twelve LLM agents from seven providers debate and vote on French presidential bi
 
 [Live demo](https://hemicycle-12.vercel.app) · Python, LiteLLM, FastAPI, Qdrant
 
-### [Explainability on graphs](https://github.com/yanimohellebi26/xai-graph-neo4j)
-
-Can a link prediction be explained by the paths of the graph? It depends on redundancy: for the transparent model, three paths explain almost everything below 30 effective paths between user and film, and almost nothing above.
-
-[Live demo](https://xai-graph-neo4j.vercel.app) · [Report (PDF, in French)](https://github.com/yanimohellebi26/xai-graph-neo4j/blob/main/rapport/rapport.pdf) · Neo4j, Cypher, scikit-learn
-
 ### [RAG course assistant](https://github.com/yanimohellebi26/RAG-Master1)
 
 Answers questions on Master 1 computer science courses and cites its sources. On 60 benchmark questions with a known source passage, hybrid search beat BM25 but ranked the right passage lower than semantic search alone (MRR@10 of 0.79 against 0.91).
@@ -34,10 +28,22 @@ An LLM gateway with an OpenAI-compatible API: quotas, team budgets, caching, and
 
 [Live demo](https://aiguilleur-indol.vercel.app), replaying a recorded run · Python, Redis, Cassandra
 
+### [CypherTune](https://github.com/yanimohellebi26/verified-cypher-rewriting)
+
+A language model rewrites slow Neo4j queries, and a checker looks for a small graph that proves the rewrite wrong. Comparing results on the target database let through 44 to 55% of the wrong rewrites; graphs proposed by a model and confirmed by execution caught all 18 held out for the test.
+
+[Live demo](https://verified-cypher-rewriting.vercel.app) · Python, Neo4j, Vertex AI, MCP
+
 ### [3D street segmentation](https://github.com/yanimohellebi26/segmentation-semantique)
 
 Labels every point of a street LiDAR scan. Trained on three scans of Lille and tested on a whole street in Paris, a pretrained Point Transformer V3 reaches 91.2% mIoU, against 58.1% for PointNet++.
 
 [Live demo](https://segmentation-semantique.vercel.app) · PyTorch, Point Transformer V3
+
+### [Explainability on graphs](https://github.com/yanimohellebi26/xai-graph-neo4j)
+
+Can a link prediction be explained by the paths of the graph? It depends on redundancy: for the transparent model, three paths explain almost everything below 30 effective paths between user and film, and almost nothing above.
+
+[Live demo](https://xai-graph-neo4j.vercel.app) · [Report (PDF, in French)](https://github.com/yanimohellebi26/xai-graph-neo4j/blob/main/rapport/rapport.pdf) · Neo4j, Cypher, scikit-learn
 
 The other projects and my research are on [my website](https://www.yanimohellebi.tech).
