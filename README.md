@@ -36,7 +36,7 @@ A guide to Lyon by day and by night: about 3,200 places, a map, an events calend
 
 ### [3D street segmentation](https://github.com/yanimohellebi26/segmentation-semantique)
 
-Labels every point of a street LiDAR scan. Trained on three scans of Lille and tested on a whole street in Paris, a pretrained Point Transformer V3 reaches 91.2% mIoU, against 58.1% for PointNet++.
+Labels every point of a street LiDAR scan. Trained on three scans of Lille and tested on a whole street in Paris, a pretrained Point Transformer V3 reaches 89.1% mIoU (mean of three runs), against 58.4% for PointNet++.
 
 [Live demo](https://segmentation-semantique.vercel.app) · PyTorch, Point Transformer V3
 
